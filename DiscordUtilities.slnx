@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DiscordUtilities.App/DiscordUtilities.App.csproj" />
+    <Project Path="src/DiscordUtilities.Core/DiscordUtilities.Core.csproj" />
+    <Project Path="src/DiscordUtilities.MediaCache/DiscordUtilities.MediaCache.csproj" />
+    <Project Path="src/DiscordUtilities.Translation/DiscordUtilities.Translation.csproj" />
+  </Folder>
+</Solution>
